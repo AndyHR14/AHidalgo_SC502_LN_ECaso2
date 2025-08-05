@@ -4,7 +4,7 @@ $loginIn = $_SESSION["email"] ?? '' != '' ? true : false;
 ?>
 
 <header>
-    <h1>Restaurante</h1>
+    <h1>Citas Clinica</h1>
     <nav>
         <a href="index.php">Inicio</a>
         <a href="citas.php">Citas</a>
